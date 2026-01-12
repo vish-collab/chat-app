@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: #cfc1c1;
+        }
+
+        .navbar{
+            width: 100%;
+            height: 50px;
+            display: flex;
+        }
+
+        .search-input{
+            height: 30px;
+            margin-left: 100px;
+            margin-top: 6px;
+            border-radius: 50px;
+            border-style: none;
+        }
+
+        .search-btn{
+            margin-left: 2px;
+            border-radius: 20px;
+            border-style: none;
+            cursor: pointer;
+        }
+
+        .nav1{
+            width: 20%;
+            height: 50px;
+            background-color: hsl(226, 41%, 15%);
+        }
+
+        .nav2{
+            width: 80%;
+            height: 50px;
+            list-style: none;
+            background-color: hsl(180, 41%, 15%);;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav2 li{
+            color: white;
+            padding: 70px;
+        }
+
+        .tablebox{
+            height: 210px;
+            width: 100%;
+            background-color: #000305;
+             margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .tbox{
+            width: 90%;
+            font-size: 20px;
+        }
+
+        .tbox th{
+            border:solid #552b2b;
+            color: hwb(158 9% 7%);
+        }
+
+        .tbox tr td{
+            border: 2px solid #874545;
+            text-align: center;
+            color: hwb(158 9% 7%);
+        }
+
+        .imagebox{
+            max-width: 250px;
+            opacity: 0.9;
+          margin-left: 50px;
+          margin-top: 40px;
+          margin-bottom: 20px;
+        }
+        .music{
+            display: flex;
+            justify-content:baseline;
+            margin-left: 636px;
+            margin-bottom: 20px;
+        }
+        .video{
+            max-width: 250px;
+            opacity: 0.8;
+           padding-left: 52px;
+           margin-left: 50px;
+          margin-right: 40px;
+          
+        }
+        
+    </style>
+    <div class="navbar">
+        <div class="nav1">
+            <input type="text" placeholder="Search here" class="search-input">
+            <button class="search-btn">&#128269;</button>
+        </div>
+        <div class="nav2">
+            <a href=""><li>HOME</li></a>
+            <a href=""><li>ABOUT</li></a>
+            <a href="./loginform.html"><li>LOGIN FORM</li></a>
+            <a href=""><li>CONTACT</li></a>
+        </div>
+    </div>
+    <div class="tablebox">
+        <table class="tbox">
+        <tr>
+            <th>NAME</th>
+            <th>ROLL NO</th>
+            <th>CLASS</th>
+            <th>marks</th>
+        </tr>
+
+        <tr>
+            <td>ANCHAL</td>
+            <td>22011103003</td>
+            <td>B.TECH</td>
+            <td>90%</td>
+        </tr>
+
+        <tr>
+            <td>SHABNAM</td>
+            <td>22011103018</td>
+            <td>B.TECH</td>
+            <td>95%</td>
+        </tr>
+        
+        <tr>
+            <td>VISHALI</td>
+            <td>22011103022</td>
+            <td>B.TECH</td>
+            <td>92%</td>
+        </tr>
+    
+        </table>
+    </div>
+    <center>
+    <div class="imagebox">
+        <img class="VGC" src="./DP.jpg" width="100%" alt="">
+    </div>
+    </center>
+    <center>
+    <div class="music">
+    <audio controls width="100%" muted autoplay loop controls>
+        <source src="https://orangefreesounds.com/wp-content/uploads/2021/01/Sounds-in-a-forest.mp3" type="audio/mpeg">
+    </audio>
+    </div>
+    </center>
+    <center>
+    <div class="video">
+    <video controls width="100%" muted autoplay loop controls>
+    <source src="./nature.mp4" type="video/mp4">
+ </video>
+</center>
+</div>
+</body>
+</html>
